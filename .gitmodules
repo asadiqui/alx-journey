@@ -1,0 +1,12 @@
+[submodule "alx-system_engineering-devops"]
+	path = alx-system_engineering-devops
+	url = https://github.com/asadiqui/alx-system_engineering-devops
+[submodule "C-examples"]
+	path = C-examples
+	url = https://github.com/asadiqui/C-examples
+[submodule "alx-low_level_programming"]
+	path = alx-low_level_programming
+	url = https://github.com/asadiqui/alx-low_level_programming
+[submodule "printf"]
+	path = printf
+	url = https://github.com/asadiqui/printf
